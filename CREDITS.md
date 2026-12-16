@@ -8,4 +8,4 @@ The desktop previews show artwork from [Papirus](https://github.com/PapirusDevel
 
 The input/output interface for `hs-convert` was inspired by [Srcery Convert](https://github.com/srcery-colors/srcery-convert). The converter uses its own implementation and the [Honey & Sage palette](honey-palette.json).
 
-Woodland Morning was generated with ImageGen for Honey & Sage. [Wallpaper prompt](assets/woodland-morning-prompt.md)
+Tidal Reach was generated with ImageGen for Honey & Sage, using the painted Gruvbox lock-screen inlet as a style reference. [Wallpaper prompt](assets/tidal-reach-prompt.md)

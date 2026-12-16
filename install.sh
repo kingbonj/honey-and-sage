@@ -15,5 +15,5 @@ for mode in Light Dark; do
     rsync -a --no-owner --no-group --delay-updates -- "themes/$name/" "$destination/"
 done
 
-install -D -m 644 -- assets/woodland-morning.png "$data_dir/backgrounds/honey-and-sage/woodland-morning.png"
-printf '%s\n' 'Installed Honey & Sage Light, Dark and Woodland Morning.'
+install -D -m 644 -- assets/tidal-reach.png "$data_dir/backgrounds/honey-and-sage/tidal-reach.png"
+printf '%s\n' 'Installed Honey & Sage Light, Dark and Tidal Reach.'

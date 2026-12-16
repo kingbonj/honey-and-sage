@@ -4,7 +4,7 @@ Honey & Sage is a Light and Dark Cinnamon and GTK theme. Light uses chalk and cl
 
 ![Honey & Sage palette, showing the sage, honey and grey ramps](assets/palette.png)
 
-[Palette guide](PALETTE.md) · [Machine-readable palette](honey-palette.json) · [Woodland Morning wallpaper](assets/woodland-morning.png)
+[Palette guide](PALETTE.md) · [Machine-readable palette](honey-palette.json) · [Tidal Reach wallpaper](assets/tidal-reach.png)
 
 ## Desktop previews
 
@@ -24,7 +24,7 @@ cd honey-and-sage
 ./install.sh
 ```
 
-In **System Settings → Themes → Advanced settings**, select **Honey-and-Sage-Light** or **Honey-and-Sage-Dark** for **Applications** and **Desktop**. The installer also puts Woodland Morning in `~/.local/share/backgrounds/honey-and-sage/` by default. Add it in **Backgrounds** to use it on the desktop.
+In **System Settings → Themes → Advanced settings**, select **Honey-and-Sage-Light** or **Honey-and-Sage-Dark** for **Applications** and **Desktop**. The installer also puts Tidal Reach in `~/.local/share/backgrounds/honey-and-sage/` by default. Add it in **Backgrounds** to use it on the desktop.
 
 For the one-click **Style** entry, install Papirus and Adwaita cursors first. On Debian-based systems the packages are `papirus-icon-theme` and `adwaita-icon-theme`. The preset uses Papirus for Light, Papirus Dark for Dark and Adwaita for the pointer.
 
