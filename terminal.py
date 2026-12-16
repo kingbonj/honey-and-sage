@@ -6,7 +6,7 @@ import argparse
 from gi.repository import Gio, GLib
 
 from colours import contrast
-from hs_palette import HONEY, PALETTE_ROLES, SWATCHES
+from hs_palette import DESKTOP, HONEY, SWATCHES
 
 PROFILES = "org.gnome.Terminal.ProfilesList"
 PROFILE = "org.gnome.Terminal.Legacy.Profile"
@@ -37,7 +37,7 @@ ANSI_SWATCHES = {
 
 
 def profile_values(mode):
-    colours = PALETTE_ROLES[mode]
+    colours = DESKTOP[mode]
     bg, fg, accent = (colours[key] for key in ("background", "foreground", "accent"))
     cursor = SWATCHES["dark-honey"] if mode == "Light" else accent
     ansi = [SWATCHES[name] for name in ANSI_SWATCHES[mode]]

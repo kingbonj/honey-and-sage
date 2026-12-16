@@ -49,7 +49,7 @@ Install the two profiles with GNOME Terminal and Python’s PyGObject bindings a
 ./terminal.py --verify
 ```
 
-Choose **Honey & Sage Light** or **Honey & Sage Dark** from the new-tab menu. [Portable dconf profile file](terminal/honey-and-sage.dconf)
+Choose **Honey & Sage Light** or **Honey & Sage Dark** from the new-tab menu. The profiles match the greyer desktop backgrounds. [Portable dconf profile file](terminal/honey-and-sage.dconf)
 
 ## Recolour images with hs-convert
 

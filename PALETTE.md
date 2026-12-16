@@ -17,6 +17,6 @@ Use grey for large surfaces, sage for selections and icon details, and honey for
 
 Pair Golden Honey or Straw fills with Charcoal text. Use a light sage tint for selections and deeper sage for small marks on Light. GTK and Cinnamon derive hover states, borders and shadows from the palette. The [Sass palette inputs](source/sass/_honey-palette.scss) hold those desktop colour roles.
 
-The terminal profiles use exact swatches for text, backgrounds, cursor, selection and all 16 ANSI slots. Some slots share a swatch so ANSI text remains legible on the default background, especially in Light. [Terminal profile file](terminal/honey-and-sage.dconf)
+The terminal profiles use the main window background in each mode, Chalk in Light and `#2B2D2B` in Dark. Foreground, cursor, selection and ANSI colours come from the base palette and those window greys. Some ANSI slots share a swatch so text remains legible, especially in Light. [Terminal profile file](terminal/honey-and-sage.dconf)
 
 The converter chooses a sage, honey or neutral ramp and interpolates by lightness to preserve shading. Use the hex values directly for exact flat colours.
