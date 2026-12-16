@@ -1,6 +1,6 @@
 # Honey & Sage
 
-Honey & Sage is a Light and Dark Cinnamon and GTK theme. Light uses chalk and cloud greys with pale sage. Dark uses olive grey and charcoal, with lighter sage and straw accents. Honey yellow highlights active controls in both appearances.
+Honey & Sage is a Light and Dark Cinnamon and GTK theme. Light uses a chalk workspace and soft grey window chrome. Dark uses charcoal greys. Sage marks selections and honey yellow highlights active controls in both appearances.
 
 ![Honey & Sage palette, showing the sage, honey and grey ramps](assets/palette.png)
 

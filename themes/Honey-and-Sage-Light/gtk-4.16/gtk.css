@@ -7,14 +7,14 @@
   --brown-5: #9BA986;
   --light-1: #F5F6F3;
   --light-2: #EBEDEA;
-  --light-3: #D1D5CF;
+  --light-3: #D6D8D5;
   --light-4: #E1B956;
   --light-5: #292C27;
   --dark-1: #EED489;
   --dark-2: #9BA986;
-  --dark-3: #415343;
-  --dark-4: #373B32;
-  --dark-5: #292C27;
+  --dark-3: #444744;
+  --dark-4: #363837;
+  --dark-5: #2B2D2B;
   --blue-1: #a2bbb1;
   --blue-2: #83a598;
   --blue-3: #458588;
@@ -52,7 +52,7 @@
   --purple-5: #8f3f71;
   --accent-bg-color: #E1B956;
   --accent-fg-color: #292c27;
-  --accent-color: #576a49;
+  --accent-color: #596d4a;
   --destructive-bg-color: #9d0006;
   --destructive-fg-color: #EBEDEA;
   --destructive-color: #9d0006;
@@ -71,11 +71,11 @@
   --view-fg-color: #292C27;
   --headerbar-bg-color: #EBEDEA;
   --headerbar-fg-color: #292C27;
-  --headerbar-border-color: #D1D5CF;
+  --headerbar-border-color: #D6D8D5;
   --headerbar-backdrop-color: #eff0ed;
   --headerbar-shade-color: rgba(41, 44, 39, 0.12);
   --headerbar-darker-shade-color: rgba(41, 44, 39, 0.3);
-  --sidebar-bg-color: #E9F0E3;
+  --sidebar-bg-color: #EFF0EE;
   --sidebar-fg-color: #292C27;
   --sidebar-backdrop-color: #F5F6F3;
   --sidebar-border-color: rgba(41, 44, 39, 0.12);
@@ -88,9 +88,9 @@
   --card-bg-color: #EBEDEA;
   --card-fg-color: #292C27;
   --card-shade-color: rgba(41, 44, 39, 0.12);
-  --dialog-bg-color: #E9F0E3;
+  --dialog-bg-color: #EFF0EE;
   --dialog-fg-color: #292C27;
-  --popover-bg-color: #E9F0E3;
+  --popover-bg-color: #EFF0EE;
   --popover-fg-color: #292C27;
   --popover-shade-color: rgba(41, 44, 39, 0.12);
   --overview-bg-color: #F5F6F3;
@@ -100,5 +100,5 @@
   --active-toggle-bg-color: #EBEDEA;
   --active-toggle-fg-color: #292C27;
   --shade-color: rgba(41, 44, 39, 0.12);
-  --scrollbar-outline-color: #D1D5CF;
+  --scrollbar-outline-color: #D6D8D5;
 }

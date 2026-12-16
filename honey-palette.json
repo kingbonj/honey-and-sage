@@ -52,5 +52,21 @@
       "sidebar": "olive-grey",
       "rail": "pewter"
     }
+  },
+  "window_surfaces": {
+    "Light": {
+      "border": "#D6D8D5",
+      "panel": "#E5E7E4",
+      "sidebar": "#EFF0EE",
+      "rail": "#D1D5CF"
+    },
+    "Dark": {
+      "background": "#2B2D2B",
+      "surface": "#363837",
+      "border": "#444744",
+      "panel": "#303330",
+      "sidebar": "#323432",
+      "rail": "#4A4C49"
+    }
   }
 }

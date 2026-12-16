@@ -3,7 +3,7 @@
     headerbar:not(.flat):not(:backdrop),
     .titlebar.default-decoration:not(:backdrop) {
         background-color: $titlebar;
-        box-shadow: inset 0 -2px $honey-rail;
+        box-shadow: inset 0 -1px $honey-rail;
     }
 
     headerbar:not(.flat):backdrop {
@@ -19,6 +19,12 @@
         .nemo-places-sidebar .view:not(:selected),
         .places-treeview.view:not(:selected) {
             background-color: $honey-sidebar;
+        }
+
+        .nemo-places-sidebar row:selected,
+        .places-treeview.view:selected {
+            color: $honey-foreground;
+            background-color: mix($honey-secondary, $honey-sidebar, 18%);
         }
     }
 }
