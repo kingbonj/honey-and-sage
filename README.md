@@ -8,9 +8,11 @@ Honey & Sage is a Light and Dark Cinnamon and GTK theme. Light uses chalk and cl
 
 ## Desktop previews
 
+The previews show Papirus folder artwork recoloured with `hs-convert`. Games and Pictures start from Papirus’s yellow alternatives, and Projects starts from its brown alternative, so the previews show both the sage and honey ramps.
+
 | Light | Dark |
 | --- | --- |
-| ![Native GTK preview of Honey & Sage Light with Papirus icons](screenshots/desktop-light.png) | ![Native GTK preview of Honey & Sage Dark with Papirus Dark icons](screenshots/desktop-dark.png) |
+| ![Honey & Sage Light with sage, honey and grey recoloured folders](screenshots/desktop-light.png) | ![Honey & Sage Dark with sage, honey and grey recoloured folders](screenshots/desktop-dark.png) |
 
 ## Install on Cinnamon
 
@@ -30,7 +32,7 @@ For the one-click **Style** entry, install Papirus and Adwaita cursors first. On
 sudo install -D -m 644 cinnamon/honey-and-sage.styles /usr/share/cinnamon/styles.d/honey-and-sage.styles
 ```
 
-Reopen **Themes**, select **Honey & Sage** from **Style**, then select **Light** or **Dark**. The desktop previews use these icon sets.
+Reopen **Themes**, select **Honey & Sage** from **Style**, then select **Light** or **Dark**. To use recoloured folders, convert a local copy of your icon theme and select it under **Themes → Advanced settings → Icons**.
 
 ## GNOME Terminal
 
