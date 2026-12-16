@@ -1,0 +1,9 @@
+@import url("../gtk-4.0/gtk.css");
+
+$variant: 'light';
+$topbar: 'light';
+$gtk-modern: true;
+
+@import '../../sass/variables';
+@import '../../sass/colors';
+@import '../../sass/gtk/colors-libadwaita';

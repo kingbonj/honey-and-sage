@@ -1,0 +1,30 @@
+{
+  "styles": [
+    {
+      "name": "Honey & Sage",
+      "default": "dark",
+      "light": [
+        {
+          "name": "Default",
+          "gtk": "Honey-and-Sage-Light",
+          "cinnamon": "Honey-and-Sage-Light",
+          "icons": "Papirus",
+          "cursor": "Adwaita",
+          "color": "#E1B956",
+          "color2": "#F5F6F3"
+        }
+      ],
+      "dark": [
+        {
+          "name": "Default",
+          "gtk": "Honey-and-Sage-Dark",
+          "cinnamon": "Honey-and-Sage-Dark",
+          "icons": "Papirus-Dark",
+          "cursor": "Adwaita",
+          "color": "#EED489",
+          "color2": "#292C27"
+        }
+      ]
+    }
+  ]
+}

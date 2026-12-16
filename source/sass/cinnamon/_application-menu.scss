@@ -1,0 +1,111 @@
+// Cinnamon 6.6 Application Menu. The legacy menu still uses its own rules.
+.appmenu-background {
+	.popup-menu-content {
+		padding: 0;
+		color: $text;
+		background-color: $popover;
+		border: 1px solid $border;
+		border-radius: $menu-radius;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.24);
+	}
+
+	.appmenu-main-box { spacing: 0; }
+	.appmenu-right-box { padding: $space-size * 2; spacing: $space-size; }
+	.appmenu-categories-applications-box { spacing: $space-size * 2; }
+	.appmenu-applications-box, .appmenu-categories-applications-box:top {
+		padding: 0;
+	}
+
+	.appmenu-sidebar {
+		color: $text;
+		background-color: $base;
+		padding: $space-size * 2 $space-size;
+		border-radius: ($menu-radius - 1px) 0 0 ($menu-radius - 1px);
+
+		&:ltr { border-right: 1px solid $divider; }
+		&:rtl {
+			border-left: 1px solid $divider;
+			border-radius: 0 ($menu-radius - 1px) ($menu-radius - 1px) 0;
+		}
+	}
+
+	.appmenu-sidebar-user-box {
+		padding: $space-size $space-size $space-size * 2;
+		.user-icon { icon-size: $large-size; }
+		.user-widget-label {
+			color: $text;
+			font-weight: bold;
+			padding-top: $space-size;
+		}
+	}
+	.appmenu-sidebar-scrollbox { padding: 0 $space-size; }
+
+	.appmenu-category-button,
+	.appmenu-category-button-greyed,
+	.appmenu-category-button-selected,
+	.appmenu-application-button,
+	.appmenu-application-button-selected,
+	.appmenu-sidebar-button {
+		padding: $space-size $space-size * 1.5;
+		spacing: $space-size;
+		border-radius: $corner-radius / 2;
+		color: $text;
+	}
+
+	.appmenu-sidebar-button:hover,
+	.appmenu-category-button:hover,
+	.appmenu-application-button:hover {
+		background-color: rgba($primary, 0.16);
+	}
+
+	.appmenu-category-button-selected,
+	.appmenu-application-button-selected {
+		background-color: rgba($primary, 0.23);
+		box-shadow: inset 0 0 0 1px $primary;
+	}
+
+	.appmenu-application-button:focus,
+	.appmenu-category-button:focus,
+	.appmenu-sidebar-button:focus {
+		background-color: rgba($primary, 0.23);
+		box-shadow: inset 0 0 0 2px $primary;
+	}
+
+	.appmenu-category-button-greyed, .appmenu-application-button-description {
+		color: $text-secondary;
+	}
+
+	.appmenu-application-button:highlighted,
+	.appmenu-application-button-selected:highlighted { font-weight: bold; }
+
+	.appmenu-search-box, .appmenu-system-box { spacing: $space-size; }
+	.appmenu-system-button {
+		@extend %flat_button;
+		padding: $space-size * 1.5;
+	}
+	.appmenu-system-button:focus { box-shadow: inset 0 0 0 1px $primary; }
+	.appmenu-system-button-shutdown:hover { color: $error; }
+
+	.popup-separator-menu-item {
+		height: $space-size;
+		-gradient-height: 1px;
+		-gradient-start: $divider;
+		-gradient-end: $divider;
+		-margin-horizontal: $space-size;
+	}
+}
+
+#appmenu-search-entry {
+	@extend %entry;
+	caret-color: $text;
+}
+
+.appmenu-search-entry-icon { icon-size: 1em; color: $text; }
+
+#panel .menu-cinnamon-org-applet {
+	border-radius: $corner-radius / 2;
+
+	.applet-icon, .system-status-icon { -st-icon-style: regular; }
+	&:active, &:checked { background-color: rgba($primary, 0.23); }
+	&:focus { box-shadow: inset 0 0 0 1px $primary; }
+}

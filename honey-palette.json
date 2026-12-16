@@ -1,0 +1,56 @@
+{
+  "ramps": {
+    "sage": {
+      "sage-mist": "#E9F0E3",
+      "pale-sage": "#DDE8D0",
+      "soft-sage": "#BCCAB4",
+      "laurel": "#9BA986",
+      "turf": "#799871",
+      "kale": "#637B52",
+      "deep-sage": "#415343"
+    },
+    "honey": {
+      "honey-cream": "#FFF5D8",
+      "beeswax": "#F7E5AF",
+      "straw": "#EED489",
+      "golden-honey": "#E1B956",
+      "honey-oak": "#C8A36C",
+      "amber": "#A77B38",
+      "dark-honey": "#77521F"
+    },
+    "grey": {
+      "chalk": "#F5F6F3",
+      "cloud": "#EBEDEA",
+      "dove-grey": "#DFE2DE",
+      "pebble": "#D1D5CF",
+      "silver-grey": "#B5BBB3",
+      "pewter": "#737A71",
+      "olive-grey": "#373B32",
+      "charcoal": "#292C27"
+    }
+  },
+  "desktop": {
+    "Light": {
+      "background": "chalk",
+      "surface": "cloud",
+      "border": "pebble",
+      "accent": "golden-honey",
+      "secondary": "kale",
+      "foreground": "charcoal",
+      "panel": "dove-grey",
+      "sidebar": "sage-mist",
+      "rail": "silver-grey"
+    },
+    "Dark": {
+      "background": "charcoal",
+      "surface": "olive-grey",
+      "border": "deep-sage",
+      "accent": "straw",
+      "secondary": "laurel",
+      "foreground": "cloud",
+      "panel": "olive-grey",
+      "sidebar": "olive-grey",
+      "rail": "pewter"
+    }
+  }
+}

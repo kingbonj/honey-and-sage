@@ -1,0 +1,29 @@
+[:c20d4c0f-0e19-507a-85c4-0f4d0ae08d0d]
+visible-name='Honey & Sage Light'
+use-theme-colors=false
+foreground-color='#292C27'
+background-color='#F5F6F3'
+bold-color-same-as-fg=true
+bold-color='#292C27'
+cursor-colors-set=true
+cursor-background-color='#77521F'
+cursor-foreground-color='#F5F6F3'
+highlight-colors-set=true
+highlight-background-color='#E1B956'
+highlight-foreground-color='#292C27'
+palette=['#292C27', '#77521F', '#415343', '#77521F', '#373B32', '#77521F', '#415343', '#292C27', '#373B32', '#77521F', '#415343', '#77521F', '#373B32', '#77521F', '#415343', '#292C27']
+
+[:034260fe-712a-59e8-a17e-7d527564a114]
+visible-name='Honey & Sage Dark'
+use-theme-colors=false
+foreground-color='#EBEDEA'
+background-color='#292C27'
+bold-color-same-as-fg=true
+bold-color='#EBEDEA'
+cursor-colors-set=true
+cursor-background-color='#EED489'
+cursor-foreground-color='#292C27'
+highlight-colors-set=true
+highlight-background-color='#EED489'
+highlight-foreground-color='#292C27'
+palette=['#9BA986', '#C8A36C', '#9BA986', '#E1B956', '#B5BBB3', '#EED489', '#BCCAB4', '#DFE2DE', '#B5BBB3', '#E1B956', '#BCCAB4', '#EED489', '#DFE2DE', '#F7E5AF', '#DDE8D0', '#F5F6F3']

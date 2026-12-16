@@ -1,0 +1,10 @@
+@if $honey-theme {
+    windowcontrols {
+        border-spacing: 5px;
+
+        > button:not(.suggested-action):not(.destructive-action) > image {
+            border-radius: 4px 8px 4px 4px;
+            padding: 1px 4px;
+        }
+    }
+}

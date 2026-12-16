@@ -1,0 +1,24 @@
+// Honey & Sage has a flat edge between window chrome and the content.
+@if $honey-theme {
+    headerbar:not(.flat):not(:backdrop),
+    .titlebar.default-decoration:not(:backdrop) {
+        background-color: $titlebar;
+        box-shadow: inset 0 -2px $honey-rail;
+    }
+
+    headerbar:not(.flat):backdrop {
+        background-color: $titlebar-backdrop;
+    }
+
+    .nemo-window {
+        .primary-toolbar {
+            background-color: mix($honey-surface, $honey-background, 62%);
+        }
+
+        .nemo-places-sidebar,
+        .nemo-places-sidebar .view:not(:selected),
+        .places-treeview.view:not(:selected) {
+            background-color: $honey-sidebar;
+        }
+    }
+}

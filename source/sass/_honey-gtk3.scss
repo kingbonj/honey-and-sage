@@ -1,0 +1,9 @@
+@if $honey-theme {
+    button.titlebutton:not(.suggested-action):not(.destructive-action),
+    .titlebar.default-decoration button.titlebutton {
+        border-radius: 4px 8px 4px 4px;
+        min-width: 23px;
+        min-height: 17px;
+        margin: 0 2px;
+    }
+}

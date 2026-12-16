@@ -1,0 +1,70 @@
+# Honey & Sage
+
+Honey & Sage is a Light and Dark Cinnamon and GTK theme. Light uses chalk and cloud greys with pale sage. Dark uses olive grey and charcoal, with lighter sage and straw accents. Honey yellow highlights active controls in both appearances.
+
+![Honey & Sage palette, showing the sage, honey and grey ramps](assets/palette.png)
+
+[Palette guide](PALETTE.md) · [Machine-readable palette](honey-palette.json) · [Woodland Morning wallpaper](assets/woodland-morning.png)
+
+## Desktop previews
+
+| Light | Dark |
+| --- | --- |
+| ![Native GTK preview of Honey & Sage Light with Papirus icons](screenshots/desktop-light.png) | ![Native GTK preview of Honey & Sage Dark with Papirus Dark icons](screenshots/desktop-dark.png) |
+
+## Install on Cinnamon
+
+The prebuilt styles cover Cinnamon 6.6, GTK 3, GTK 4 and GTK 4.16. Install as your desktop user with `rsync` available.
+
+```sh
+git clone https://github.com/kingbonj/honey-and-sage.git
+cd honey-and-sage
+./install.sh
+```
+
+In **System Settings → Themes → Advanced settings**, select **Honey-and-Sage-Light** or **Honey-and-Sage-Dark** for **Applications** and **Desktop**. The installer also puts Woodland Morning in `~/.local/share/backgrounds/honey-and-sage/` by default. Add it in **Backgrounds** to use it on the desktop.
+
+For the one-click **Style** entry, install Papirus and Adwaita cursors first. On Debian-based systems the packages are `papirus-icon-theme` and `adwaita-icon-theme`. The preset uses Papirus for Light, Papirus Dark for Dark and Adwaita for the pointer.
+
+```sh
+sudo install -D -m 644 cinnamon/honey-and-sage.styles /usr/share/cinnamon/styles.d/honey-and-sage.styles
+```
+
+Reopen **Themes**, select **Honey & Sage** from **Style**, then select **Light** or **Dark**. The desktop previews use these icon sets.
+
+## GNOME Terminal
+
+| Light | Dark |
+| --- | --- |
+| ![Honey & Sage Light rendered in a VTE terminal with sample ANSI colours](screenshots/terminal-light.png) | ![Honey & Sage Dark rendered in a VTE terminal with sample ANSI colours](screenshots/terminal-dark.png) |
+
+Install the two profiles with GNOME Terminal and Python’s PyGObject bindings available. The installer registers the profiles alongside your existing ones and leaves your default profile selection in place.
+
+```sh
+./terminal.py
+./terminal.py --verify
+```
+
+Choose **Honey & Sage Light** or **Honey & Sage Dark** from the new-tab menu. [Portable dconf profile file](terminal/honey-and-sage.dconf)
+
+## Recolour images with hs-convert
+
+`hs-convert` maps SVG paints and raster colours onto the Honey & Sage ramps while retaining shading. It requires Python 3 and Pillow. PNG, WebP, TIFF and SVG retain transparency. Raster inputs also include JPEG and BMP.
+
+```sh
+./hs-convert photo.png photo-honey.png
+./hs-convert folder.svg folder-honey.svg
+./hs-convert --keep-symbolic /path/to/input-icons ./honey-icons
+```
+
+The output path must be new. Directory conversion preserves symlink aliases. `--keep-symbolic` preserves symbolic icon paints. If the output is an icon theme, run `gtk-update-icon-cache -f ./honey-icons` afterwards.
+
+## Stylesheet source
+
+The ready-to-use CSS and its widget artwork are in [themes](themes). The [Sass source](source) includes the palette inputs, layouts and Honey & Sage overrides. To regenerate the CSS, install `sassc` and run:
+
+```sh
+./build-css.py
+```
+
+[Credits and licensing](CREDITS.md)
