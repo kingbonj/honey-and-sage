@@ -36,9 +36,11 @@ Reopen **Themes**, select **Honey & Sage** from **Style**, then select **Light**
 
 ## GNOME Terminal
 
+The screenshots show the same Python snippet and ANSI swatches in both profiles. The syntax highlighter uses the terminal’s ANSI colours.
+
 | Light | Dark |
 | --- | --- |
-| ![Honey & Sage Light rendered in a VTE terminal with sample ANSI colours](screenshots/terminal-light.png) | ![Honey & Sage Dark rendered in a VTE terminal with sample ANSI colours](screenshots/terminal-dark.png) |
+| ![Syntax-highlighted Python and ANSI swatches in Honey & Sage Light](screenshots/terminal-light.png) | ![Syntax-highlighted Python and ANSI swatches in Honey & Sage Dark](screenshots/terminal-dark.png) |
 
 Install the two profiles with GNOME Terminal and Python’s PyGObject bindings available. The installer registers the profiles alongside your existing ones and leaves your default profile selection in place.
 

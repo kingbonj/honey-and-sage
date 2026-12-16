@@ -4,7 +4,7 @@ The Honey & Sage changes, theme stylesheets and widget artwork are distributed u
 
 The theme derives from Fausto Korpsvart’s Gruvbox GTK Theme, based on Vince Liuice’s GTK themes, with source from revision [578cd220](https://github.com/Fausto-Korpsvart/Gruvbox-GTK-Theme/commit/578cd220). Honey & Sage adapts the palette, Cinnamon panel, window controls and GTK styling.
 
-The desktop previews show artwork from [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) recoloured with `hs-convert`. The terminal screenshots use the GNOME Terminal profiles rendered with VTE.
+The desktop previews show artwork from [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) recoloured with `hs-convert`. The terminal screenshots use the GNOME Terminal profiles rendered with VTE and Python syntax highlighted by [Pygments](https://pygments.org/).
 
 The input/output interface for `hs-convert` was inspired by [Srcery Convert](https://github.com/srcery-colors/srcery-convert). The converter uses its own implementation and the [Honey & Sage palette](honey-palette.json).
 
